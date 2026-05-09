@@ -37,7 +37,7 @@
                     <h2 class="main_head text-md-center text-start text-white">The QA & Inspection Process</h2>
                 </div>
                 <div class="row gx-5 mt-5">
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">1</div>
                             <div class="feature-content">
@@ -46,7 +46,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">2</div>
                             <div class="feature-content">
@@ -57,7 +57,7 @@
                     </div>
                 </div>
                 <div class="row gx-5">
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">3</div>
                             <div class="feature-content">
@@ -66,7 +66,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">4</div>
                              <div class="feature-content">

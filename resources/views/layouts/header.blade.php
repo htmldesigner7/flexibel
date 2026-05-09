@@ -155,7 +155,7 @@ src="https://www.facebook.com/tr?id=1502808340956968&ev=PageView&noscript=1"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-@include('layouts.loader')
+ @include('layouts.loader')
 
 <div class="circle"></div>
 <!-- header -->

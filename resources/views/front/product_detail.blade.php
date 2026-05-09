@@ -284,7 +284,7 @@ model-viewer {
                 
             </div>
             <div class="tab-pane fade" id="pills-accessories" role="tabpanel" aria-labelledby="pills-accessories-tab">
-                <div class="row gx-5 gy-4 gy-md-0">
+                <div class="row gx-5 gy-4 gy-lg-0">
             <div class="col-lg-6">
                 <img src="{{asset('public/products/adv_image/'.$product_detail->adv_image)}}" alt="{{  str_replace(['-', '_'],' ', pathinfo($product_detail->adv_image, PATHINFO_FILENAME)) }}" class="img-fluid">
             </div>

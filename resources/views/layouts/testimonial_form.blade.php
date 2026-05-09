@@ -61,7 +61,7 @@
               <!--<div class="col-md-12 mb-lg-4 mb-md-3">-->
               <!--  <label>Captcha *</label>                -->
               <!--</div>-->
-              <div class="col-md-3">
+              <div class="col-lg-3">
                 <button type="submit" id="submitBtn" class="prod_btn">
                   Submit
                   <span class="svg ms-2">

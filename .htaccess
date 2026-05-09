@@ -1,10 +1,11 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
-  RewriteBase /
+  RewriteBase /flexibel-laravel/
   
-  # Block access to all subdomains like mail.flexibel.ae
-    RewriteCond %{HTTP_HOST} !^flexibel\.ae$ [NC]
-    RewriteRule ^(.*)$ https://flexibel.ae/$1 [R=301,L]
+  # Production-only redirect to main domain (skip localhost)
+  RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+  RewriteCond %{HTTP_HOST} !^flexibel\.ae$ [NC]
+  RewriteRule ^(.*)$ https://flexibel.ae/$1 [R=301,L]
 
   # 1. Force non-www and HTTPS
   RewriteCond %{HTTP_HOST} ^www\.(.*)$ [NC]
@@ -14,19 +15,22 @@ RewriteRule ^product/interlok-hose/?$ https://flexibel.ae/product/interlock-hose
 RewriteRule ^products/metallic-expansion-joints/?$ https://flexibel.ae/product/metallic-expansion-joints [R=301,L]
 RewriteRule ^get-products-by-joint/?$ https://flexibel.ae/ [R=301,L]
 
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
 RewriteCond %{HTTP_REFERER} ^https?://its-me-in-here\.pages\.dev [NC,OR]
 RewriteCond %{HTTP_HOST} ^its-me-in-here\.pages\.dev$ [NC]
 RewriteRule ^(.*)$ https://flexibel.ae/ [L,R=301]
 
+  # Enforce HTTPS only on non-local hosts
+  RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
     RewriteCond %{THE_REQUEST} \s/index\.(html?|php)\s [NC]
-  RewriteRule ^index\.(html?|php)$ https://%{HTTP_HOST}/ [R=301,L]
+  RewriteRule ^index\.(html?|php)$ /flexibel-laravel/ [R=301,L]
   # 2. Single Page Application (React/Vue/Angular) routing
   # If request is not a real file or directory, send to index.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.php [L]
+  RewriteRule . /flexibel-laravel/index.php [L]
 
  
 

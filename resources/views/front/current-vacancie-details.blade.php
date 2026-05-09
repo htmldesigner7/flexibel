@@ -42,7 +42,7 @@
     </div>
     <div class="container mt-100">
         <div class="row">
-            <div class="col-md-9 vacancie_form">
+            <div class="col-lg-9 vacancie_form">
                 <form class="stepper_wrapper" id="jobForm" action="{{ route('job-details.submit') }}" method="POST" enctype="multipart/form-data">
                     @csrf
                     <p>Fill out the form below with your details, and we’ll get back to you as soon as possible.</p>

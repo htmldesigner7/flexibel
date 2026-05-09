@@ -53,7 +53,7 @@
     <div class="container">
         <div class="row">
             @if(!empty($caseStudy->section1_title) || !empty($caseStudy->section1_description))
-                <div class="col-lg-6 mb-3">
+                <div class="col-md-6 mb-4">
                     <div class="service_box">
                         <h4 class="sub_title_f34">{{ $caseStudy->section1_title }}</h4>
                         {!! $caseStudy->section1_description !!}
@@ -62,7 +62,7 @@
             @endif
 
             @if(!empty($caseStudy->section2_title) || !empty($caseStudy->section2_description))
-                <div class="col-lg-6 mb-3">
+                <div class="col-md-6 mb-4">
                     <div class="service_box">
                         <h4 class="sub_title_f34">{{ $caseStudy->section2_title }}</h4>
                         {!! $caseStudy->section2_description !!}
@@ -71,7 +71,7 @@
             @endif
 
             @if(!empty($caseStudy->section3_title) || !empty($caseStudy->section3_description))
-                <div class="col-lg-6 mb-3">
+                <div class="col-md-6 mb-4">
                     <div class="service_box">
                         <h4 class="sub_title_f34">{{ $caseStudy->section3_title }}</h4>
                         {!! $caseStudy->section3_description !!}
@@ -79,7 +79,7 @@
                 </div>
             @endif
              @if(!empty($caseStudy->main_title))
-                <div class="col-lg-6 mb-3">
+                <div class="col-md-6 mb-4">
                     <div class="service_box">
                         <h4 class="sub_title_f34">{!! $caseStudy->main_title !!}</h4>
                     </div>

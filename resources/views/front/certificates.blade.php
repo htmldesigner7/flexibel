@@ -29,10 +29,10 @@
                     relentless commitment to excellence is validated by globally recognized certifications, ensuring
                     your operations benefit from uncompromising safety, durability, and compliance</p>
             </div>
-            <div class="col-lg-2 mb-4 mb-lg-auto">
+            <div class="col-md-2 mb-4 mb-lg-auto">
                 <img src="{{ asset('public/front/images/certi_top.png')}}" alt="Core Certifications" class="img-fluid">
             </div>
-            <div class="col-lg-10">
+            <div class="col-md-10">
                 <h5 class="certi_head">
                     ADNOC Approved Expansion Joint:
                     Trusted Partner in Powering the UAE’s Oil & Gas Legacy
@@ -50,7 +50,7 @@
     <div class="container">
         <div class="row">
             @foreach ($certificates as $certificate )
-                <div class="col-lg-3 mb-4">
+                <div class="col-md-4 col-lg-3 mb-4">
                     <div class="certibox_wrapper">
                         <div class="certi_box">
                             <!--<a href="{{ asset('public/certificate_pdfs/'.$certificate->pdf)}}" data-fancybox="gallery">-->

@@ -36,9 +36,9 @@
             <h1 class="main_head text-start">Latest Industries & Technologies Blogs</h1>
             <p> Explore our latest blogs to stay informed and up to date. Get insights, trends, and updates all in one place!</p>
         </div>
-        <div class="row mt-2 mt-md-1 g-4 g-md-5">
+        <div class="row mt-2 mt-md-1 g-4 g-lg-5">
             @foreach ($blogs as $blog)
-                <div class="col-md-4">
+                <div class="col-md-6 col-lg-4">
                     <a href="{{route('blog-detail',['url'=>$blog->url])}}">
                         <div class="blog_card">
                             <img src="{{asset('public/blogs/front_image/'.$blog->front_image)}}" class="img-fluid " alt="{{  str_replace(['-', '_'],' ', pathinfo($blog->front_alt_tag, PATHINFO_FILENAME)) }}">

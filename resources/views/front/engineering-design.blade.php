@@ -38,7 +38,7 @@
                     <p>At Flexibel, every joint starts with design. Expansion joints are not commodities, they are engineered components that must absorb movement, pressure, and thermal cycles without compromising the system. A good design prevents failures, extends service life, and lowers total cost of ownership.</p>
                 </div>
                 <div class="row gx-5 mt-5">
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">1</div>
                             <div class="feature-content">
@@ -47,7 +47,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">2</div>
                             <div class="feature-content">
@@ -58,7 +58,7 @@
                     </div>
                 </div>
                 <div class="row gx-5">
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">3</div>
                             <div class="feature-content">
@@ -67,7 +67,7 @@
                             </div>
                         </div>
                     </div>
-                    <div class="col-lg-6">
+                    <div class="col-md-6">
                         <div class="feature-item">
                             <div class="feature-number">4</div>
                             <div class="feature-content">

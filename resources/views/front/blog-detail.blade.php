@@ -96,7 +96,7 @@
             <h1 class="main_head text-start">{{$blog_details->title}}</h1>
             <p>{!! html_entity_decode($blog_details->short_description) !!}</p>
             <div class="row">
-                <div class="col-md-6 col-lg-6 col-xl-6">
+                <div class=" col-lg-6 col-xl-6">
                     {!! html_entity_decode($blog_details->description ?? 'No description available.') !!}
                 </div>
                 <div class="col-lg-6">

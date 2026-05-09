@@ -68,7 +68,7 @@
                                 <small class="text-danger">{{ $message }}</small>
                             @enderror
                         </div>
-                        <div class="col-md-3">
+                        <div class="col-lg-3">
                             <button type="submit" id="submit" class="prod_btn">
                                 Submit
                                 <span class="svg ms-2">

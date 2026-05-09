@@ -24,7 +24,7 @@
 <section class="about mt-100 position-relative" >
     <div class="container">
         <div class="row align-items-center">
-            <div class="col-lg-7 col-xl-7">
+            <div class="col-lg-7 col-xl-7 mb-4 mb-lg-0">
                 <div class="read-more-text">
                     <p class="sub_head ms-0">Our What</p>
                 <h1 class="main_head text-start">About Flexibel</h1>
@@ -43,13 +43,13 @@
                 </div>
                 <a href="javascript:void(0)" class="read-more-btn">Read More</a>
             </div>
-            <div class="col-lg-5 pe-lg-0">
-                <img src="{{asset('public/front/images/about_engineering_solutions.png')}}" alt="about engineering solutions" class=" img-fluid">
+            <div class="col-lg-5 pe-lg-0 ">
+                <img src="{{asset('public/front/images/about_engineering_solutions.png')}}" alt="about engineering solutions" class="w-100">
             </div>
         </div>
         
         <div class="row mt-100">
-            <div class="col-md-4">
+            <div class="col-md-4 mb-4 mb-lg-0">
               <img src="{{asset('public/front/images/Huzaifa _MD.jpg')}}" alt="director" class="img-fluid w-100 bd_rd_10">
             </div>
             <div class="col-md-8 ">
@@ -82,7 +82,7 @@ Across EPC projects, shipyards, and process industries, the integrity of a pipin
                     <!--    <h3 class="sub_title text-white">Strengthening Industrial Resilience with Regional Expertise and Global Standards</h3>-->
                     <!--    <p>Flexibel® is a proud participant in the UAE’s <b>“Make it in the Emirates”</b> campaign—part of the nation’s <b>Operation 300Bn</b> strategy to boost industrial growth and reduce reliance on oil. By handling every stage of production locally, from raw materials to quality assurance, Flexibel® supports industrial resilience, supply chain security, and the growth of UAE talent.</p>-->
                     <!--</div>-->
-                    <div class="col-lg-4 mb-md-0 mb-3">
+                    <div class="col-lg-4 mb-lg-0 mb-4 text-center">
                         <img src="{{asset('public/front/images/made_in_emirates.png')}}" alt="about engineering solutions" class=" img-fluid">
                     </div>
                     <div class="col-lg-8">
@@ -112,7 +112,7 @@ the ability to remain accessible to international clients and address critical, 
 <section class="mt-100 position-relative">
     <div class="container-fluid ms-lg-0">
         <div class="row">
-           <div class="col-lg-5 ps-0 d-md-block d-none">
+           <div class="col-lg-5 ps-0 d-lg-block d-none">
                 <img src="{{asset('public/front/images/about-vision-mission.png')}}" alt="vision mission" class=" img-fluid" style="width:80%">
             </div>
             <div class="col-md-11 col-lg-6 col-xl-6">

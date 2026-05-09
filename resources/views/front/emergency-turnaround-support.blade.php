@@ -143,7 +143,7 @@
 <section class="mt-100">
     <div class="container">
         <div class="row ">
-            <div class="col-lg-4">
+            <div class="col-md-4">
                 <h2 class="main_head text-start">Key Benefits</h2>
                 <ul class="key_list">
                     <li>24-hour build capability for urgent replacements</li>
@@ -152,7 +152,7 @@
                     <li>Reduced downtime and minimized financial loss</li>
                 </ul>
             </div>
-            <div class="col-lg-4 bd_left">
+            <div class="col-md-4 bd_left">
                 <h2 class="main_head text-start">Use Cases</h2>
                 <ul class="key_list">
                     <li>Power plants facing sudden expansion joint rupture during peak load</li>
@@ -161,7 +161,7 @@
                     <li>EPC contractors managing compressed commissioning timelines</li>
                 </ul>
             </div>
-            <div class="col-lg-4 bd_left">
+            <div class="col-md-4 bd_left">
                 <h2 class="main_head text-start">Deliverables</h2>
                 <ul class="key_list">
                     <li>Emergency build and delivery of joints within 24 hours</li>

@@ -57,7 +57,7 @@
                         <source media="(min-width:768px)" srcset="{{asset('public/front/images/hero_slide_4.png')}}" class="img-fluid" style="height:100vh;width:100vw;" loading="lazy">
                         <img src="{{asset('public/front/images/banner_1_M.jpg')}}" alt="Expansion Joints" class="img-fluid" style="height:100vh;width:100vw;" loading="lazy">
                     </picture>
-                    <div class="customslider-text col-xxl-5 col-lg-5">
+                    <div class="customslider-text col-xxl-5 col-md-7 col-lg-5">
                         <h1>RESILIENCE<br> ENGINEERED</h1>
                         <p class="mb-md-5 mb-4 col-xxl-9 col-md-11 col-lg-12  col-sm-6" >At Flexibel, engineering means turning system complexity into dependable performance. Our expansion joints protect critical piping systems, manage stress, extend service life, and secure operational continuity. Every project carries our promise: resilience, precision, and trust engineered in the Emirates.
 </p>
@@ -83,7 +83,7 @@
 </svg>
                             </span>
                             </a>
-                            <p class="sub_txt">
+                            <p class="sub_txt col-12 col-md-9 col-lg-12">
                                                         Provide your details for an immediate cost and delivery response.
                             </p>
                             </div>
@@ -216,11 +216,11 @@
             <div class="col-lg-12 my-0 my-md-5 mt-md-0 mt-4">
                 <p class="sub_head pt-3">Our Focus</p>
             </div>
-            <div class="col-md-4">
+            <div class="col-lg-4">
                 <h2 class="main_head text-start">Zero Failure</h2>
                 <p>Flexibel expansion joints are engineered to meet international standards and verified through rigorous quality control. Every unit undergoes <b>PMI, NDT, hydrostatic testing, and helium leak detection* </b> before dispatch. With full documentation and traceability, you can be confident that no unproven joint ever reaches your site ensuring safety, compliance, and reliability in operation.</p>
             </div>
-            <div class="col-md-4 position-relative start_model">
+            <div class="col-lg-4 position-relative start_model">
                  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
                  <model-viewer
                         id="scrollModel"
@@ -240,18 +240,18 @@
                           style="width:100%; height:400px;position:absolute; top:-55%;"
                     ></model-viewer>
             </div>
-            <div class="col-md-4"></div>
+            <div class="col-lg-4"></div>
         </div>
         <div class="row  step-3 wow animate__animated animate__fadeInUp" >
-            <div class="col-md-4"></div>
-            <div class="col-md-4"></div>
-            <div class="col-md-4 d-flex flex-column justify-content-end">
+            <div class="col-lg-4"></div>
+            <div class="col-lg-4"></div>
+            <div class="col-lg-4 d-flex flex-column justify-content-end">
                    <h2 class="main_head text-start">Minimal Downtime</h2>
                   <p>Flexibel’s operations are structured for speed and continuity. Our <b>centralized UAE production facility</b>, combined with a <b>ready stock of raw materials</b> and an extensive design library, allows us to respond faster. In critical cases, this setup enables us to manufacture and dispatch within 24 hours, ensuring shutdowns are minimized and commissioning schedules are protected.</p>
             </div>
         </div>
         <div class="row  step-4 wow animate__animated animate__fadeInUp">
-             <div class="col-md-4 mt-4">
+             <div class="col-lg-4 mt-4">
                 <h2 class="main_head text-start">Maximum Resilience</h2>
                 <p>Pipelines face constant stresses, pressure fluctuations, thermal expansion, vibration, and misalignment risks. Flexibel joints are engineered with precise material selection, robust weld integrity, and tailored movement capability to handle these conditions. The result is longer service life, fewer unplanned failures, and lower total cost of ownership across your operations.</p>
             </div>
@@ -581,7 +581,7 @@
               <!--          </div>-->
               <!--      </div>-->
               <div class="row">
-                  <div class="col-lg-6 mb-4">
+                  <div class="col-md-6 mb-4">
                       <div class="our_serv_header">
                           <div>
                               <p class="sub_head">What We Do</p>
@@ -589,7 +589,7 @@
                           </div>
                       </div>
                   </div>
-                  <div class="col-lg-6 mb-4">
+                  <div class="col-md-6 mb-4">
                       <div class="our_serv_box">
                           <a class="Services_slide_box" href="javascript:void(0)">
                                     <div class="">
@@ -609,7 +609,7 @@
                             </a>
                       </div>
                   </div>
-                  <div class="col-lg-6 mb-4">
+                  <div class="col-md-6 mb-4">
                       <a class="Services_slide_box" href="javascript:void(0)">
                                     <div>
                                         <h2 class="test_name">Inspection &amp; QA</h2>
@@ -626,7 +626,7 @@
                                     <!--</a>-->
                             </a>
                   </div>
-                  <div class="col-lg-6 mb-4">
+                  <div class="col-md-6 mb-4">
                       <a class="Services_slide_box" href="javascript:void(0)">
                                     <div>
                                         <h2 class="test_name">Comprehensive Audit</h2>
@@ -643,7 +643,7 @@
                                     <!--</a>-->
                             </a>
                   </div>
-                  <div class="col-lg-6 mb-4">
+                  <div class="col-md-6 mb-4">
                       <a class="Services_slide_box" href="javascript:void(0)">
                                     <div>
                                         <h2 class="test_name">Field Services & Repair</h2>
@@ -660,7 +660,7 @@
                                     <!--</a>-->
                             </a>
                   </div>
-                  <div class="col-lg-6 mb-4">
+                  <div class="col-md-6 mb-4">
                       <a class="Services_slide_box" href="javascript:void(0)">
                                     <div>
                                         <h2 class="test_name">Emergency & Turnaround Support</h2>

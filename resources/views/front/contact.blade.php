@@ -21,7 +21,7 @@
 <section class="mt-100">
     <div class="container">
         <div class="row gy-4">
-            <div class="col-lg-12">
+            <div class="col-md-12">
                 <!--Contact Us-->
                 <!--<p class="sub_head ms-0">Get in Touch</p>-->
                 <!--<p class="sub_head ms-0">Contact Us</p>-->
@@ -30,7 +30,7 @@
                     We’re here to help! Contact us for inquiries, quotes, or technical support. Our team is ready to
                     assist you with all your bellows and expansion joint needs.</p>
             </div>
-            <div class="col-lg-4">
+            <div class="col-md-4">
                 <div class="contact_de">
                     <img src="{{ asset('public/front/images/tail.svg')}}" alt="tail" class="img-fluid mb-2">
                     <h2 class="main_head_red mb-0">Dubai</h2>
@@ -57,7 +57,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-lg-4">
+            <div class="col-md-4">
                 <div class="contact_card">
                     <img src="{{ asset('public/front/images/tail.svg')}}" alt="tail" class="img-fluid mb-2">
                     <h2 class="main_head_red mb-0">Bahrain</h2>
@@ -84,7 +84,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-lg-4">
+            <div class="col-md-4">
                 <div class="contact_card">
                     <img src="{{ asset('public/front/images/tail.svg')}}" alt="tail" class="img-fluid mb-2">
                     <h2 class="main_head_red mb-0">Abu Dhabi</h2>
@@ -111,7 +111,7 @@
                     </ul>
                 </div>
             </div>
-            <div class="col-lg-12 mt-md-5 mt-3">
+            <div class="col-md-12 mt-md-5 mt-3">
                 <div class="enquiry_wrapper prod_slider_wraper">
                     <div class="enquiry_ctnt position-relative">
                         <h2 class="main_head text-white text-start">Urgent Requirement? Get a Rapid Response</h2>
@@ -131,7 +131,7 @@
     </div>
     <div class="container mt-100" id="contact-us">
         <div class="row">
-            <div class="col-md-9 vacancie_form" >
+            <div class="col-lg-9 vacancie_form" >
                 <div class="stepper_wrapper">
                     <p >Fill out the form below with your details, and we’ll get back to you as soon as possible.</p>
                     <form  id="contactform" action="{{route('contact.submit')}}" method="post" >
@@ -209,7 +209,7 @@
                     {!! NoCaptcha::renderJs() !!}
                 </div>
             </div>
-            <div class="col-md-3 form_img">
+            <div class="col-lg-3 form_img">
                 <img src="{{ asset('public/front/images/contact_globe.png')}}" alt="contact" class=" img-fluid" style="filter: brightness(0.8) blur(0px);">
             </div>
         </div>

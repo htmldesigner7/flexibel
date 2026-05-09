@@ -40,9 +40,9 @@
             </p>
             <?php } ?>
         </div>
-        <div class="row mt-0 mt-md-5 g-md-5 gy-5">
+        <div class="row mt-0 mt-lg-5 g-md-5 gy-5">
             @foreach ($products as $product)
-                <div class="col-md-4">
+                <div class="col-md-6 col-lg-4">
                     <div class="product_card">
                         <a href="{{ route('product-detail', $product->url) }}">
                             <img src="{{asset('public/products/front_image/'.$product->front_image)}}" alt="{{  str_replace(['-', '_'],' ', pathinfo($product->front_image, PATHINFO_FILENAME)) }}" class="img-fluid bd_rd_10">

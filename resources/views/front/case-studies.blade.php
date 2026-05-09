@@ -25,7 +25,7 @@
             <h1 class="main_head text-start">Latest Case-studies</h1>
             <p>Discover how our engineered expansion joints solve real-world industrial challenges, with performance you can rely on.</p>
         </div>
-        <div class="row mt-1 mt-md-1 g-4 g-md-5">
+        <div class="row mt-1 mt-md-1 g-4 g-lg-5">
             @foreach ($casestudies as $data)
                 <div class="col-md-6">
                     <a href="{{ route('case-studies-detail', ['url' => $data->casestudy_url]) }}">
